@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Arbeitsmaterial, gehört nicht zur Website
+_originale-alte-website/
+_bilder-original/
+.taste-skill/
+.claude/
+
+# Python
+__pycache__/
